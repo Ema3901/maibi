@@ -1,0 +1,55 @@
+# ── Android / Gradle ──
+.gradle/
+build/
+*/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# ── Android Studio / IntelliJ ──
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+
+# ── Llaves de firma y secretos (NUNCA subir) ──
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json
+
+# ── Python / ML ──
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+ml/**/data/raw/
+ml/**/checkpoints/
+ml/**/runs/
+*.h5
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Los modelos finales (.tflite) que usa la app sí se suben,
+# desde app/src/main/assets/. Los intermedios no.
+
+# ── Documentos privados de planeación (NO van al repo) ──
+REQUISITOS.md
+privado/
+
+# ── Sistema ──
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

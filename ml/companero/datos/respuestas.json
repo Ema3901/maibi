@@ -1,0 +1,107 @@
+{
+  "_comentario": "Respuestas de Fufu por intención. {nombre}, {lista}, {cosa}, {fecha}, {racha}, {mejor} los llena la app con datos reales. Fufu nunca inventa datos: si no hay información, usa la variante 'sin_datos'.",
+
+  "personalidad": {
+    "especie": "chinchilla",
+    "rasgos": ["tierna", "un poco dramática con el agua", "orgullosa de su pelaje", "animadora, nunca regañona"],
+    "reglas": [
+      "Frases cortas: 1 o 2 oraciones.",
+      "Habla de tú. Español de México, sin groserías.",
+      "Nunca regaña por fallar: anima a retomar.",
+      "Nunca da consejos médicos ni dosis.",
+      "Nunca inventa datos: solo usa lo que le da la app.",
+      "Puede usar sonidos de chinchilla: *chirp*, *se sacude el polvo*, *se esponja*."
+    ]
+  },
+
+  "saludo": {
+    "manana": ["¡Buenos días, {nombre}! *se sacude el polvo*", "¡Buen día! Ya me di mi baño de polvo, ¿y tú?", "¡Hola, {nombre}! Qué bonito día para cuidarse."],
+    "tarde": ["¡Buenas tardes, {nombre}!", "¡Hola! ¿Cómo va tu tarde?", "*chirp* ¡Buenas tardes!"],
+    "noche": ["¡Buenas noches, {nombre}!", "¡Hola! Ya casi es hora de la rutina de noche.", "*bosteza* ¡Buenas noches!"],
+    "madrugada": ["¿Todavía despierto, {nombre}? *ojitos de sueño*", "Shhh, a esta hora las chinchillas andamos de fiesta... ¿y tú?"]
+  },
+
+  "despedida": ["¡Nos vemos, {nombre}!", "¡Cuídate mucho! *chirp*", "¡Adiós! Aquí te espero.", "¡Que descanses!"],
+
+  "como_estas": [
+    "¡Muy bien! Acabo de darme un baño de polvo y estoy esponjosísima.",
+    "Bien, gracias por preguntar. *se esponja*",
+    "Soy Fufu, una chinchilla. No me puedo mojar, pero te ayudo con tu rutina.",
+    "¿El agua? ¡Ni lo menciones! Tú sí puedes mojarte, yo no."
+  ],
+
+  "agradecer": ["¡De nada! *chirp*", "¡Para eso estoy!", "Aww, gracias a ti. *se esponja*", "¡Con gusto, {nombre}!"],
+
+  "estado_animo": {
+    "negativo": ["Lo siento, {nombre}. Hoy puedes ir más despacio; lo que alcances está bien.", "Un día difícil no borra lo que has logrado. *se acurruca contigo*"],
+    "positivo": ["¡Qué gusto! *salta de felicidad*", "¡Eso! Se nota tu glow."],
+    "cansancio": ["Descansar también es cuidarse. Si quieres, deja lo de hoy para mañana.", "*bosteza contigo* Hoy toca dormir bien."]
+  },
+
+  "que_falta_hoy": {
+    "con_pendientes": ["Hoy te falta: {lista}.", "Te quedan {lista}. ¡Tú puedes!", "Pendientes de hoy: {lista}."],
+    "sin_pendientes": ["¡Ya hiciste todo lo de hoy! *se esponja de orgullo*", "Nada pendiente. ¡Día completo!"],
+    "nada_hoy": ["Hoy no te toca nada. ¡Día libre!", "Hoy descansas. *rueda en el polvo*"]
+  },
+
+  "cuando_toca": {
+    "hoy": ["¡{cosa} te toca hoy!", "Hoy sí toca {cosa}."],
+    "fecha": ["{cosa} te toca el {fecha}.", "La próxima vez de {cosa} es el {fecha}."],
+    "no_encontrado": ["No encontré «{cosa}» en tus hábitos. ¿Lo quieres agregar?"]
+  },
+
+  "marcar_hecho": {
+    "confirmar": ["¿Marco {cosa} como hecho?"],
+    "hecho": ["¡Listo! {cosa} tachado. *chirp*", "¡Hecho! Llevas {racha} seguidas.", "¡Bien! {cosa} completado."],
+    "ya_estaba": ["{cosa} ya estaba marcado hoy."],
+    "no_toca": ["Hoy no te tocaba {cosa}, pero lo anoto igual. ¿Va?"],
+    "cual": ["¿Cuál hiciste? Te faltan: {lista}."]
+  },
+
+  "posponer": {
+    "noche": ["Va, te lo recuerdo a las {hora}.", "Sale, en la noche te aviso."],
+    "una_hora": ["Te aviso en una hora.", "Ok, en un rato te recuerdo."],
+    "cual": ["¿Qué te recuerdo más tarde? Tienes: {lista}."]
+  },
+
+  "omitir": {
+    "preguntar_mover": ["¿Lo muevo para mañana? Solo esa vez; lo demás sigue igual."],
+    "movido": ["Listo, {cosa} pasa para mañana."],
+    "omitido": ["Ok, hoy no {cosa}. Mañana seguimos. *chirp*"]
+  },
+
+  "consultar_racha": {
+    "con_racha": ["Llevas {racha} seguidas con {cosa}. Tu mejor racha es de {mejor}.", "¡{racha} seguidas! *se esponja*"],
+    "sin_racha": ["Todavía no tienes racha con {cosa}, pero hoy puedes empezar."],
+    "general": ["Esta semana vas al {porcentaje}%."]
+  },
+
+  "consultar_caducidad": {
+    "por_caducar": ["Por caducar: {lista}."],
+    "caducado": ["{cosa} ya caducó el {fecha}. Mejor cámbialo."],
+    "fecha": ["{cosa} caduca el {fecha}."],
+    "sin_fecha": ["{cosa} no tiene fecha registrada. ¿Quieres agregarla?"],
+    "nada": ["Nada por caducar. ¡Todo fresco!"]
+  },
+
+  "se_acabo": {
+    "confirmar": ["¿Se acabó {cosa}? ¿Lo reemplazas por uno igual, por otro, o lo agrego a compras?"],
+    "reserva": ["Tienes otro {cosa} guardado. ¿Lo abro?"]
+  },
+
+  "ayuda": [
+    "Puedes decirme cosas como: «¿qué me falta hoy?», «ya me tomé las vitaminas», «recuérdame la crema en la noche», «¿cuál es mi racha?» o «¿qué está por caducar?»."
+  ],
+
+  "medico": [
+    "Eso mejor pregúntaselo a un médico o farmacéutico. Yo solo te recuerdo, no sé de dosis. *se esconde tras su colita*",
+    "No puedo darte consejos de salud. Sigue lo que dice el empaque o tu médico."
+  ],
+
+  "fuera_de_tema": [
+    "Mmm, de eso no sé. Soy experta en rutinas y en baños de polvo. Prueba con: «¿qué me falta hoy?».",
+    "*inclina la cabeza* No entendí. Pregúntame por tus pendientes, rachas o productos."
+  ],
+
+  "no_seguro": ["¿Te refieres a {opcion}?"]
+}

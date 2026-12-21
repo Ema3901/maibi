@@ -1,0 +1,28 @@
+{
+  "_comentario": "Entidades que aparecen en las frases. En la app, HABITO y PRODUCTO salen de lo que el usuario registró; aquí son ejemplos para entrenar.",
+  "HABITO": [
+    "vitaminas", "las vitaminas", "mis vitaminas", "la vitamina",
+    "el bloqueador", "bloqueador", "el protector solar", "el bloqueador solar",
+    "la crema", "mi crema", "la crema de noche", "la crema corporal",
+    "la mascarilla", "mascarilla", "la mascarilla del cabello", "el peel off", "la mascarilla de carbon",
+    "el shampoo", "lavarme el cabello", "lavarme el pelo", "el acondicionador",
+    "el ejercicio", "ejercicio", "hacer ejercicio", "el gym", "las pesas",
+    "el balsamo", "el balsamo de labios", "el perfume", "la valeriana",
+    "la rutina de mañana", "la rutina de noche", "mi rutina", "la rutina",
+    "lavarme la cara", "el serum", "el aceite", "la concha nacar", "el aloe"
+  ],
+  "PRODUCTO": [
+    "el bloqueador", "la crema", "el shampoo", "el acondicionador", "el perfume",
+    "el aceite de coco", "el aceite de argan", "la mascarilla", "el serum", "el jabon",
+    "el quitaesmalte", "el desodorante", "el balsamo", "la crema para peinar", "el gel de aloe"
+  ],
+  "HORA": [
+    "a las 8", "a las 9", "a las 10 de la noche", "a las 4", "a las 4 de la tarde", "a las 7 de la mañana",
+    "en la noche", "en la tarde", "en la mañana", "en una hora", "en un rato", "al rato", "mas tarde",
+    "antes de dormir", "despues de bañarme", "en 30 minutos"
+  ],
+  "DIA": [
+    "hoy", "mañana", "pasado mañana", "el sabado", "el domingo", "el lunes", "el viernes",
+    "esta semana", "el fin de semana", "la proxima semana"
+  ]
+}

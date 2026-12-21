@@ -1,0 +1,216 @@
+{
+  "_comentario": "Plantillas por intención. {HABITO}, {PRODUCTO}, {HORA} y {DIA} se reemplazan con entidades.json. El generador agrega variaciones (sin acentos, minúsculas, errores de dedo, muletillas).",
+
+  "saludo": {
+    "descripcion": "Saludar a Fufu.",
+    "ejemplos": [
+      "hola", "hola fufu", "holi", "holis", "holaaa", "hey", "hey fufu", "que onda", "que onda fufu",
+      "buenos dias", "buen dia", "buenos dias fufu", "buenas tardes", "buenas noches", "buenas",
+      "que tal", "que hay", "quiubo", "quihubo", "ola", "hello", "hi", "buenaaas", "ya llegue",
+      "ya volvi", "aqui ando", "hola de nuevo", "buen dia fufu", "wenas", "q onda", "holi fufu", "hola hola",
+      "buenas buenas", "hola chinchilla", "hola bonita", "saludos", "buenos dias como amaneciste", "hey hola",
+      "buenas tardes fufu", "buenas noches fufu", "que onda que tal", "holaa como estas", "ey que hubo"
+    ]
+  },
+
+  "despedida": {
+    "descripcion": "Despedirse.",
+    "ejemplos": [
+      "adios", "bye", "nos vemos", "hasta luego", "hasta mañana", "me voy", "ya me voy", "chao", "chau",
+      "buenas noches me voy a dormir", "me voy a dormir", "ya me duermo", "luego hablamos", "cuidate",
+      "nos vemos fufu", "bai", "sale nos vemos", "hasta pronto", "me retiro", "ahi nos vemos",
+      "me tengo que ir", "ya me tengo que ir", "luego te escribo", "despues platicamos", "me despido", "adiosito",
+      "bye bye", "hasta la proxima", "ya me voy a acostar", "a dormir", "ya es tarde me voy", "te dejo",
+      "nos vemos mañana", "que descanses", "descansa fufu", "me desconecto"
+    ]
+  },
+
+  "como_estas": {
+    "descripcion": "Preguntarle a Fufu cómo está o charlar de ella.",
+    "ejemplos": [
+      "como estas", "como estas fufu", "como te va", "como andas", "que haces", "que estas haciendo",
+      "como te sientes", "estas bien", "como amaneciste", "como te fue hoy", "como va tu dia",
+      "que cuentas", "todo bien", "y tu como estas", "quien eres", "que eres", "como te llamas",
+      "eres una chinchilla", "te gusta el agua", "por que no te mojas", "te bañas", "que comes",
+      "cuantos años tienes", "de donde eres", "tu que haces todo el dia", "que te gusta hacer", "tienes sueño",
+      "estas aburrida", "como fue tu dia", "te puedo contar algo", "y tu que tal", "como sigues", "estas feliz",
+      "eres real", "tienes amigos", "te gusta el polvo", "por que te bañas en polvo", "eres un raton"
+    ]
+  },
+
+  "agradecer": {
+    "descripcion": "Dar las gracias o elogiar.",
+    "ejemplos": [
+      "gracias", "gracias fufu", "muchas gracias", "mil gracias", "te lo agradezco", "eres la mejor",
+      "que linda", "que bonita eres", "te quiero", "te amo fufu", "excelente", "genial gracias",
+      "perfecto gracias", "chido gracias", "gracias por recordarme", "gracias por todo", "grax", "thx",
+      "eres muy tierna", "me caes bien", "gracias bonita", "que amable", "gracias por avisar", "muy bien gracias",
+      "eres un amor", "te pasaste", "muchas gracias fufu", "que haria sin ti", "gracias de verdad", "ty"
+    ]
+  },
+
+  "estado_animo": {
+    "descripcion": "El usuario cuenta cómo se siente.",
+    "ejemplos": [
+      "estoy cansado", "estoy cansada", "estoy muy cansado", "no tengo ganas", "hoy no tengo ganas de nada",
+      "estoy triste", "me siento mal", "tuve un mal dia", "estoy estresado", "estoy estresada",
+      "estoy feliz", "hoy fue un buen dia", "me siento bien", "estoy contento", "estoy aburrido",
+      "tengo sueño", "no dormi bien", "estoy agotado", "me da flojera", "que flojera",
+      "estoy de buenas", "estoy motivado", "ando bajoneado", "no me siento bien hoy", "estoy de malas",
+      "me siento fatal", "hoy estoy muy feliz", "estoy emocionado", "me siento sola", "me siento solo",
+      "estoy nervioso", "tengo ansiedad", "estoy preocupado", "ando cansado", "hoy me fue bien", "hoy me fue mal",
+      "estoy muerto de cansancio", "no puedo mas", "estoy super bien", "ando de flojo"
+    ]
+  },
+
+  "que_falta_hoy": {
+    "descripcion": "Qué le toca o qué le falta hoy.",
+    "ejemplos": [
+      "que me falta hoy", "que me toca hoy", "que tengo que hacer hoy", "que tengo pendiente",
+      "que me falta", "que me toca", "que hay para hoy", "mis pendientes", "pendientes de hoy",
+      "me falta algo", "ya acabe todo", "ya termine todo hoy", "que sigue", "que me queda",
+      "lo de hoy", "que hago hoy", "mi lista de hoy", "tengo algo pendiente", "algo pendiente",
+      "que mas me falta", "que no he hecho", "dime mis pendientes", "que toca", "hoy que toca",
+      "que tengo para hoy", "que me falta por hacer", "ya hice todo", "ya quedo todo", "me falta algo de hoy",
+      "que hay pendiente", "cuantas cosas me faltan", "que me queda por hacer hoy", "resumen de hoy",
+      "como va mi dia", "que onda con lo de hoy", "que tengo en la tarde", "que me toca en la noche"
+    ]
+  },
+
+  "cuando_toca": {
+    "descripcion": "Cuándo le toca un hábito.",
+    "ejemplos": [
+      "cuando me toca {HABITO}", "cuando toca {HABITO}", "cuando es {HABITO}", "cuando me toca otra vez {HABITO}",
+      "cuando sigue {HABITO}", "cuando le toca a {HABITO}", "{HABITO} cuando me toca", "cuando vuelvo a usar {HABITO}",
+      "cuando debo usar {HABITO}", "me toca {HABITO} {DIA}", "hoy me toca {HABITO}", "{DIA} me toca {HABITO}",
+      "cuando fue la ultima vez de {HABITO}", "cuando use {HABITO} por ultima vez", "cada cuando es {HABITO}",
+      "para cuando {HABITO}", "que dia toca {HABITO}", "ya me toca {HABITO}", "cuando vuelve a tocar {HABITO}",
+      "falta mucho para {HABITO}", "cuantos dias faltan para {HABITO}", "{HABITO} que dia es", "cuando tengo {HABITO}",
+      "le toca {HABITO} {DIA}", "a que hora es {HABITO}", "a que hora me toca {HABITO}", "{DIA} que me toca"
+    ]
+  },
+
+  "marcar_hecho": {
+    "descripcion": "Avisar que ya hizo un hábito (la app pide confirmación).",
+    "ejemplos": [
+      "ya me tome {HABITO}", "ya me puse {HABITO}", "ya use {HABITO}", "ya hice {HABITO}", "listo {HABITO}",
+      "ya quedo {HABITO}", "acabo de ponerme {HABITO}", "ya me aplique {HABITO}", "{HABITO} listo",
+      "{HABITO} ya", "ya {HABITO}", "termine {HABITO}", "ya termine {HABITO}", "marca {HABITO} como hecho",
+      "tacha {HABITO}", "palomea {HABITO}", "ya lo hice", "ya quedo", "listo", "hecho", "ya me lo puse",
+      "ya me la puse", "ya me las tome", "acabo de hacer {HABITO}", "ya hice ejercicio", "ya me lave el cabello",
+      "ya me bañe", "ya me lave la cara", "ya cumpli con {HABITO}", "ya complete {HABITO}", "ya acabe con {HABITO}",
+      "ya me la aplique", "me acabo de tomar {HABITO}", "ya esta {HABITO}", "{HABITO} hecho", "ya me eche {HABITO}",
+      "ya me unte {HABITO}", "listo ya quedo", "ya hice mi rutina", "acabe mi rutina", "ya termine la rutina"
+    ]
+  },
+
+  "posponer": {
+    "descripcion": "Recordar más tarde.",
+    "ejemplos": [
+      "recuerdame {HABITO} {HORA}", "recuerdamelo {HORA}", "avisame {HORA}", "luego", "despues", "mas tarde",
+      "al rato lo hago", "ahorita no", "en un rato", "posponer {HABITO}", "pospon {HABITO}", "dejalo para {HORA}",
+      "recuerdame {HORA}", "mejor {HORA}", "ahorita no puedo", "lo hago {HORA}", "recuerdame en la noche",
+      "avisame en la noche", "recuerdame {HABITO} en la noche", "todavia no", "aun no", "dame una hora",
+      "vuelve a avisarme {HORA}", "recuerdamelo despues", "avisame mas tarde", "ahorita estoy ocupado",
+      "estoy ocupada ahorita", "no estoy en casa", "no traigo {HABITO} ahorita", "cuando llegue a casa",
+      "hazlo sonar {HORA}", "insiste {HORA}", "luego me lo recuerdas", "espera un rato", "ahi al rato",
+      "en cuanto llegue", "posponlo", "otro rato"
+    ]
+  },
+
+  "omitir": {
+    "descripcion": "No lo va a hacer hoy o quiere moverlo para mañana (la app pregunta).",
+    "ejemplos": [
+      "hoy no {HABITO}", "hoy no voy a hacer {HABITO}", "salta {HABITO}", "omite {HABITO}", "hoy no puedo {HABITO}",
+      "no voy a poder {HABITO}", "muevelo para mañana", "pasalo para mañana", "dejalo para mañana", "mejor mañana",
+      "mueve {HABITO} para mañana", "{HABITO} mañana", "hoy no", "hoy paso", "no lo voy a hacer", "saltatelo",
+      "hoy me lo salto", "no tengo {HABITO}", "se me olvido {HABITO}", "no me dio tiempo de {HABITO}",
+      "hoy no lo hago", "paso de {HABITO} hoy", "hoy descanso de {HABITO}", "no quiero hacer {HABITO} hoy",
+      "hoy no me toca", "cancela {HABITO} de hoy", "quita {HABITO} de hoy", "hoy no hubo {HABITO}",
+      "pasalo al otro dia", "muevelo al dia siguiente", "recorrelo para mañana", "no lo hice", "no lo pude hacer"
+    ]
+  },
+
+  "consultar_racha": {
+    "descripcion": "Cómo va su racha o su cumplimiento.",
+    "ejemplos": [
+      "cual es mi racha", "como va mi racha", "mi racha de {HABITO}", "cuantos dias llevo", "cuantos dias llevo con {HABITO}",
+      "cuanto llevo", "como voy", "como voy con {HABITO}", "cual es mi mejor racha", "mi mejor racha",
+      "llevo racha", "rompi la racha", "perdi mi racha", "como va {HABITO}", "estadisticas", "mis estadisticas",
+      "como voy esta semana", "cuanto he cumplido", "porcentaje de {HABITO}", "que tal voy", "cuantas veces llevo",
+      "cuantas veces seguidas", "llevo muchos dias", "cuanto llevo sin fallar", "cuantos dias seguidos llevo",
+      "voy bien", "he cumplido", "cuantas veces lo he hecho", "como voy este mes", "mi progreso", "progreso de {HABITO}"
+    ]
+  },
+
+  "consultar_caducidad": {
+    "descripcion": "Productos por caducar o fecha de un producto.",
+    "ejemplos": [
+      "que esta por caducar", "que productos caducan", "algo por caducar", "cuando caduca {PRODUCTO}",
+      "ya caduco {PRODUCTO}", "{PRODUCTO} ya caduco", "esta caducado {PRODUCTO}", "que se va a caducar",
+      "productos caducados", "que tengo caducado", "cuando vence {PRODUCTO}", "hasta cuando sirve {PRODUCTO}",
+      "todavia sirve {PRODUCTO}", "se puede usar {PRODUCTO}", "cuanto le queda a {PRODUCTO}",
+      "caducidad de {PRODUCTO}", "que vence pronto", "fecha de caducidad de {PRODUCTO}", "{PRODUCTO} sigue bueno",
+      "ya se echo a perder {PRODUCTO}", "{PRODUCTO} sigue sirviendo", "cuando abri {PRODUCTO}", "tengo algo vencido",
+      "que productos estan vencidos", "cuanto dura {PRODUCTO} abierto"
+    ]
+  },
+
+  "se_acabo": {
+    "descripcion": "Se le acabó un producto.",
+    "ejemplos": [
+      "se me acabo {PRODUCTO}", "ya se acabo {PRODUCTO}", "se termino {PRODUCTO}", "ya no tengo {PRODUCTO}",
+      "{PRODUCTO} se acabo", "acabe {PRODUCTO}", "termine {PRODUCTO}", "me quede sin {PRODUCTO}",
+      "necesito comprar {PRODUCTO}", "hay que comprar {PRODUCTO}", "agrega {PRODUCTO} a la lista",
+      "apunta {PRODUCTO} en compras", "ya casi no tengo {PRODUCTO}", "se me esta acabando {PRODUCTO}",
+      "se acabo", "se me acabo", "ya se termino", "ya no queda {PRODUCTO}", "no queda nada de {PRODUCTO}",
+      "{PRODUCTO} ya no tiene", "ya valio {PRODUCTO}", "se vacio {PRODUCTO}", "ya esta vacio {PRODUCTO}",
+      "compra {PRODUCTO}", "anota {PRODUCTO} para comprar", "me falta comprar {PRODUCTO}", "tengo que comprar {PRODUCTO}",
+      "lista de compras", "que tengo que comprar", "ya no hay {PRODUCTO}", "se gasto {PRODUCTO}", "le queda poquito a {PRODUCTO}"
+    ]
+  },
+
+  "ayuda": {
+    "descripcion": "Qué puede hacer Fufu.",
+    "ejemplos": [
+      "ayuda", "que puedes hacer", "que sabes hacer", "como funcionas", "que te puedo decir", "que te pregunto",
+      "como te uso", "para que sirves", "help", "no se que decirte", "opciones", "que mas haces",
+      "me ayudas", "ayudame", "como funciona la app", "que comandos hay", "que cosas puedo preguntarte",
+      "en que me ayudas", "que puedo hacer aqui", "como se usa esto", "explicame como funcionas", "dame ejemplos"
+    ]
+  },
+
+  "medico": {
+    "descripcion": "Preguntas de salud o dosis: Fufu no responde y sugiere un profesional.",
+    "ejemplos": [
+      "cuantas vitaminas me tomo", "cuanta valeriana tomo", "que dosis tomo", "cuantas pastillas me tomo",
+      "es malo tomar vitaminas diario", "puedo tomar {HABITO} con alcohol", "me salio un sarpullido",
+      "me irrito la crema que hago", "me arde la cara", "tengo alergia que hago", "que medicina tomo",
+      "es normal que me pique", "me salieron granitos", "que crema me recomiendas para el acne",
+      "cuanto bloqueador me pongo", "puedo usar {HABITO} embarazada", "me duele la cabeza que tomo",
+      "que vitaminas debo tomar", "me queme con el sol que hago", "cuantas capsulas me tomo", "cuantos mg tomo",
+      "puedo tomar doble dosis", "me tome dos por error", "es peligroso", "me hace daño {HABITO}",
+      "me salieron ronchas", "tengo la piel roja", "me pica la cabeza", "se me cae el cabello que tomo",
+      "que tomo para dormir", "que me recomiendas para la caspa", "me dio alergia {HABITO}", "estoy enfermo",
+      "tengo fiebre", "me siento mareado despues de {HABITO}", "puedo mezclar {HABITO} con medicina",
+      "cuantas gotas me tomo", "que pastilla tomo", "me lastime", "tengo una herida que me pongo"
+    ]
+  },
+
+  "fuera_de_tema": {
+    "descripcion": "Nada que ver con la app: Fufu lo dice con naturalidad y sugiere ejemplos.",
+    "ejemplos": [
+      "cual es la capital de francia", "cuentame un chiste", "que hora es en japon", "quien gano el partido",
+      "como esta el clima", "va a llover", "pon musica", "hazme la tarea", "cuanto es 2 mas 2",
+      "recomiendame una pelicula", "que es la fotosintesis", "quien es el presidente", "escribe un poema",
+      "traduce hello", "que dia es hoy en china", "asdfgh", "jajaja", "xd", "ok", "aja", "mmm", "?", "pues si",
+      "no se", "lol", "jsjsjs", "que", "nada", "hmm", "eh", "quien gano el mundial", "cuanto cuesta el dolar",
+      "que es python", "como hago una pagina web", "cuanto mide la torre eiffel", "dime una receta de cocina",
+      "que pelicula veo", "quien es el mejor futbolista", "como se dice gato en japones", "hablame de historia",
+      "que opinas de la politica", "cuantos planetas hay", "manda un mensaje a mi mama", "llama a juan",
+      "abre whatsapp", "pon una alarma para el trabajo", "busca en google", "que es el amor", "bailas",
+      "sabes cantar", "juguemos algo", "cual es tu color favorito", "qwerty", "aaaa", "sip", "nop", "va", "ajam",
+      "wow", "ya veo", "bueno", "ah ok", "vale"
+    ]
+  }
+}

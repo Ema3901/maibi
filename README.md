@@ -37,11 +37,22 @@ La app **no pide permiso de internet**. Nada sale de tu teléfono: sin cuentas, 
 
 ```
 maibi/
-├── app/            # Proyecto Android (Kotlin)
-└── ml/             # Python: datasets, notebooks y entrenamiento de modelos
-    ├── segmentacion/
-    └── companero/
+├── app/            # Proyecto Android (Kotlin, Jetpack Compose)  · próximamente
+├── core/           # Lógica en Kotlin puro: repeticiones, rachas, caducidad, recordatorios
+└── ml/             # Python: datasets y entrenamiento de modelos
+    ├── companero/  # Clasificador de intenciones de Fufu
+    └── segmentacion/   # Quitar el fondo de las fotos · próximamente
 ```
+
+## Avance
+
+- [x] Requisitos y diseño
+- [x] Motor de repeticiones, rachas y caducidad (`core`) con pruebas
+- [x] Dataset de intenciones de Fufu y línea base
+- [ ] App Android: base de datos, alarmas y pantallas
+- [ ] Modelo de Fufu en TensorFlow Lite
+- [ ] Modelo para quitar el fondo
+- [ ] Temas visuales y widget
 
 ## Requisitos
 

@@ -2,7 +2,22 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Notificaciones (Android 13+ lo pide al usuario) y vibración. Sin permiso de internet. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- Alarmas exactas. Android 13+: USE_EXACT_ALARM se concede solo (es una app de recordatorios).
+         Android 12: SCHEDULE_EXACT_ALARM, que el usuario puede quitar. -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission
+        android:name="android.permission.SCHEDULE_EXACT_ALARM"
+        android:maxSdkVersion="32" />
+
+    <!-- Volver a programar las alarmas al reiniciar el teléfono. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
     <application
+        android:name=".MaibiApp"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -15,6 +30,7 @@
             android:name=".MainActivity"
             android:exported="true"
             android:label="@string/app_name"
+            android:launchMode="singleTop"
             android:theme="@style/Theme.Maibi"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -23,6 +39,40 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Botones de las notificaciones (Hecho, En la noche, Omitir...). -->
+        <receiver
+            android:name=".avisos.AccionesReceptor"
+            android:exported="false" />
+
+        <!-- Alarmas: recordatorio, pospuesto, cierre del día y fin del día. -->
+        <receiver
+            android:name=".avisos.AlarmaReceptor"
+            android:exported="false" />
+
+        <!-- Reinicio del teléfono, cambio de hora o zona horaria, actualización de la app. -->
+        <receiver
+            android:name=".avisos.ReinicioReceptor"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Comparte los audios propios con el sistema para que pueda reproducirlos. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.archivos"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/archivos" />
+        </provider>
     </application>
 
 </manifest>
